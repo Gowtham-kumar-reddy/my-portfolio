@@ -1,0 +1,1139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Gowtham Kumar Reddy - B.Tech Artificial Intelligence student, Python programmer and aspiring developer. Explore my skills and projects.">
+
+    <title>Gowtham Kumar Reddy | Portfolio</title>
+
+    <style>
+        /* ===== BASIC SETTINGS ===== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        :root {
+            --background: #0b1120;
+            --surface: #111c30;
+            --card: #17243a;
+            --cyan: #38bdf8;
+            --cyan-dark: #0ea5e9;
+            --white: #f1f5f9;
+            --muted: #a3b3c8;
+            --border: rgba(148, 163, 184, 0.18);
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .section-title span {
+            color: var(--cyan);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--muted);
+            margin-bottom: 45px;
+        }
+
+        /* ===== NAVIGATION ===== */
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 17, 32, 0.94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-container {
+            width: 85%;
+            max-width: 1150px;
+            margin: auto;
+            min-height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--cyan);
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--cyan);
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: none;
+            color: white;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* ===== BUTTONS ===== */
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background: var(--cyan);
+            color: #07111f;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            border: 1px solid var(--cyan);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--cyan-dark);
+            border-color: var(--cyan-dark);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--cyan);
+        }
+
+        .btn-outline:hover {
+            color: #07111f;
+        }
+
+        .btn-disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            background: transparent;
+            color: var(--muted);
+            border-color: var(--border);
+        }
+
+        .btn-disabled:hover {
+            transform: none;
+            background: transparent;
+        }
+
+        /* ===== HOME SECTION ===== */
+
+        #home {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.5fr 0.8fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-intro {
+            color: var(--cyan);
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(38px, 5vw, 62px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: var(--cyan);
+        }
+
+        .hero-role {
+            color: var(--muted);
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 16px;
+            max-width: 590px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .hero-profile {
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-circle {
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 85px;
+            font-weight: bold;
+            color: var(--cyan);
+            background: linear-gradient(
+                145deg,
+                #172c46,
+                #0e192c
+            );
+            border: 3px solid var(--cyan);
+            box-shadow: 0 0 45px rgba(56, 189, 248, 0.17);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        /* ===== ABOUT SECTION ===== */
+
+        #about {
+            background: var(--surface);
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: var(--muted);
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        .about-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 35px;
+            text-align: left;
+        }
+
+        .info-item {
+            padding: 18px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+        }
+
+        .info-item strong {
+            display: block;
+            color: var(--cyan);
+            margin-bottom: 5px;
+        }
+
+        .info-item span {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* ===== EDUCATION SECTION ===== */
+
+        .education-card {
+            max-width: 750px;
+            margin: auto;
+            padding: 30px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--cyan);
+            border-radius: 10px;
+        }
+
+        .education-card h3 {
+            color: var(--cyan);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: var(--muted);
+            margin-bottom: 7px;
+        }
+
+        /* ===== SKILLS SECTION ===== */
+
+        #skills {
+            background: var(--surface);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .skill-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--cyan);
+        }
+
+        .skill-card h3 {
+            color: var(--cyan);
+            margin-bottom: 17px;
+            font-size: 19px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            padding: 8px 13px;
+            background: rgba(56, 189, 248, 0.09);
+            color: #b9eaff;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .skill-note {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        /* ===== PROJECTS SECTION ===== */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            padding: 30px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--cyan);
+        }
+
+        .project-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 10px;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--cyan);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .project-card h3 {
+            font-size: 22px;
+            color: var(--cyan);
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .tech-list {
+            color: #b9eaff;
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        .project-link {
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+
+        #contact {
+            background: var(--surface);
+        }
+
+        .contact-content {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .contact-content > p {
+            color: var(--muted);
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .contact-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .contact-card p {
+            color: var(--muted);
+            margin-bottom: 8px;
+        }
+
+        .contact-card a {
+            color: var(--cyan);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* ===== FOOTER ===== */
+
+        footer {
+            padding: 25px 10%;
+            text-align: center;
+            background: var(--background);
+            border-top: 1px solid var(--border);
+        }
+
+        footer p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer span {
+            color: var(--cyan);
+        }
+
+        /* ===== SCROLL ANIMATION ===== */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease,
+                        transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        /* ===== MOBILE DESIGN ===== */
+
+        @media (max-width: 850px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-profile {
+                grid-row: 1;
+            }
+
+            .profile-circle {
+                width: 190px;
+                height: 190px;
+                font-size: 65px;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container,
+            .nav-container {
+                width: 90%;
+            }
+
+            .nav-container {
+                min-height: 68px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 68px;
+                left: 0;
+                width: 100%;
+                background: #111c30;
+                padding: 25px;
+                flex-direction: column;
+                gap: 22px;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+            .section-title {
+                font-size: 29px;
+            }
+
+            #home {
+                min-height: auto;
+                padding-top: 125px;
+                padding-bottom: 65px;
+            }
+
+            .hero-content h1 {
+                font-size: 37px;
+            }
+
+            .hero-role {
+                font-size: 18px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .about-info {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .education-card,
+            .project-card {
+                padding: 23px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .contact-buttons .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+
+    <nav>
+        <div class="nav-container">
+
+            <a href="#home" class="logo">Gowtham.</a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ===== HOME SECTION ===== -->
+
+    <section id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <p class="hero-intro">Hello, I'm</p>
+
+                <h1>
+                    Gowtham <span>Kumar Reddy</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    B.Tech Artificial Intelligence Student
+                </h2>
+
+                <p class="hero-description">
+                    I am interested in Python programming
+                    and Web Development. I enjoy learning
+                    new technologies and developing practical
+                    projects to improve my technical skills.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">
+                        Explore My Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-profile">
+                <div class="profile-circle">
+                    GR
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== ABOUT SECTION ===== -->
+
+    <section id="about" class="section">
+        <div class="container reveal">
+
+            <h2 class="section-title">
+                About <span>Me</span>
+            </h2>
+
+            <p class="section-subtitle">
+                A little introduction about myself
+            </p>
+
+            <div class="about-content">
+
+                <p>
+                    I am Gowtham Kumar Reddy, a third-year
+                    B.Tech Artificial Intelligence student
+                    at Dr. K.V. Subba Reddy Institute of
+                    Technology.
+
+                    I am interested in Python programming
+                    and Web Development. I enjoy learning
+                    new technologies and developing practical
+                    projects. I believe in improving my
+                    knowledge through continuous learning
+                    and hands-on experience.
+                </p>
+
+                <div class="about-info">
+
+                    <div class="info-item">
+                        <strong>Full Name</strong>
+                        <span>Gowtham Kumar Reddy</span>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>Degree</strong>
+                        <span>B.Tech - Artificial Intelligence</span>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>College</strong>
+                        <span>Dr. K.V. Subba Reddy Institute of Technology</span>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>Location</strong>
+                        <span>Andhra Pradesh, India</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== EDUCATION SECTION ===== -->
+
+    <section id="education" class="section">
+        <div class="container reveal">
+
+            <h2 class="section-title">
+                My <span>Education</span>
+            </h2>
+
+            <p class="section-subtitle">
+                My academic background
+            </p>
+
+            <div class="education-card">
+
+                <h3>
+                    Bachelor of Technology
+                </h3>
+
+                <p>
+                    Artificial Intelligence
+                </p>
+
+                <p>
+                    Dr. K.V. Subba Reddy Institute of Technology
+                </p>
+
+                <p>
+                    <strong>Current Year:</strong> 3rd Year
+                </p>
+
+                <p>
+                    <strong>Location:</strong> Andhra Pradesh, India
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== SKILLS SECTION ===== -->
+
+    <section id="skills" class="section">
+        <div class="container reveal">
+
+            <h2 class="section-title">
+                My <span>Skills</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Technologies and areas I am learning
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <h3>Programming</h3>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <h3>Web Development</h3>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                    </div>
+
+                    <p class="skill-note">
+                        Currently learning and practising.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <h3>Tools & Platforms</h3>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                    </div>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <h3>Areas of Study</h3>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                    </div>
+
+                    <p class="skill-note">
+                        Academic subjects and learning areas.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== PROJECTS SECTION ===== -->
+
+    <section id="projects" class="section">
+        <div class="container reveal">
+
+            <h2 class="section-title">
+                My <span>Projects</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Practical work and development experience
+            </p>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        &lt;/&gt;
+                    </div>
+
+                    <h3>Smart Security System</h3>
+
+                    <p>
+                        A Python-based desktop application
+                        developed to demonstrate user
+                        registration and authentication.
+
+                        The application uses Tkinter for
+                        its graphical interface and SQLite
+                        for storing user information and
+                        access history.
+                    </p>
+
+                    <div class="tech-list">
+                        Python | Tkinter | SQLite
+                    </div>
+
+                    <a
+                        href="https://github.com/Gowtham-kumar-reddy/Smart-Security-System"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+
+                        View Project on GitHub →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== CONTACT SECTION ===== -->
+
+    <section id="contact" class="section">
+        <div class="container reveal">
+
+            <h2 class="section-title">
+                Get In <span>Touch</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Let's connect and explore opportunities
+            </p>
+
+            <div class="contact-content">
+
+                <p>
+                    I am interested in internship opportunities,
+                    professional learning and collaboration.
+                    Feel free to reach out through email or
+                    connect with me on my professional profiles.
+                </p>
+
+                <div class="contact-card">
+
+                    <p>My Email Address</p>
+
+                    <a href="mailto:gowthamkumarreddy.official@gmail.com">
+                        gowthamkumarreddy.official@gmail.com
+                    </a>
+
+                </div>
+
+                <div class="contact-buttons">
+
+                    <a
+                        href="mailto:gowthamkumarreddy.official@gmail.com"
+                        class="btn">
+                        Email Me
+                    </a>
+
+                    <a
+                        href="https://github.com/Gowtham-kumar-reddy"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline">
+                        GitHub
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/g-gowtham-kumar-reddy-a820b2324"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+                <p style="margin-top: 30px; font-size: 13px;">
+                    Resume: Coming soon
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== FOOTER ===== -->
+
+    <footer>
+
+        <p>
+            Designed and developed by
+            <span>Gowtham Kumar Reddy</span>
+        </p>
+
+        <p style="margin-top: 8px;">
+            © <span id="currentYear"></span>
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ===== JAVASCRIPT ===== -->
+
+    <script>
+
+        // Mobile navigation menu
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+            const isOpen =
+                navLinks.classList.contains("active");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                isOpen
+            );
+
+            menuToggle.textContent =
+                isOpen ? "✕" : "☰";
+
+        });
+
+
+        // Close menu after selecting a navigation link
+
+        document.querySelectorAll(".nav-links a")
+            .forEach(function (link) {
+
+                link.addEventListener("click", function () {
+
+                    navLinks.classList.remove("active");
+
+                    menuToggle.textContent = "☰";
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                });
+
+            });
+
+
+        // Reveal sections when scrolling
+
+        const revealElements =
+            document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+
+            const observer = new IntersectionObserver(
+                function (entries) {
+
+                    entries.forEach(function (entry) {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("visible");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+
+            revealElements.forEach(function (element) {
+                observer.observe(element);
+            });
+
+        } else {
+
+            revealElements.forEach(function (element) {
+                element.classList.add("visible");
+            });
+
+        }
+
+
+        // Automatically update footer year
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
